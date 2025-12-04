@@ -7,6 +7,7 @@ public class JenkinsPracticeTest {
 	@Test
 	public void jenkinsPracticeTest() {
 		Reporter.log("Hello Jenkins", true);
+		Reporter.log("Bye Jenkins", true);
 	}
 
 }
